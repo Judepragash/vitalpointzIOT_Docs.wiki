@@ -85,6 +85,25 @@ g) Review your entries one last time before setting up the service
 type 'yes'. 
 Now, the IOT core/core lite software will be brought up.
 
+h) When Installation and setting up services are completed, following info will be displayed. 
+
+![](https://github.com/Judepragash/vitalpointzIOT_Docs/raw/master/2%20DO%20Completed.png)
+
+Now, the your instance of IOT Core/IOT Core Lite is available on the given link. 
+Check your registered Email for invite mail with first login credential.
+
+i) Enter the URL provided in your browser. Use the registered Email and password sent on email to login.
+
+![](https://github.com/Judepragash/vitalpointzIOT_Docs/raw/master/2%20DO%20WebUI%20UP.png)
+
+j) You will be prompted to change the password. 
+
+![](https://github.com/Judepragash/vitalpointzIOT_Docs/raw/master/2%20DO%20Change%20PWD.png)
+
+k) Now the platform is ready for use.
+
+![](https://github.com/Judepragash/vitalpointzIOT_Docs/raw/master/2%20DO%20Platform%20Ready.png)
+
 
 ## About vitalpointz,Inc
 
