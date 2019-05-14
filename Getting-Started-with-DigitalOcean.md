@@ -51,6 +51,20 @@ Click Create.
 
 ## Step 2: Setup up the IOT Service
 
+a) The droplet is listed once the droplet is ready.
+
+copy the IP address of the droplet.
+
+b) login to droplet from your console using SSH. 
+
+type 'yes' when prompted by SSH. 
+
+c) The SSH shell presents customized Shell of vitalpointz secure IOT Core/Core Lite.
+
+type Install to install the IOT Core/Core Lite Software.
+
+d) Accept EULA by typing 'yes' when prompted.
+
 
 ## About vitalpointz,Inc
 
