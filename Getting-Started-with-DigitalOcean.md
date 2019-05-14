@@ -57,13 +57,33 @@ copy the IP address of the droplet.
 
 b) login to droplet from your console using SSH. 
 
+![](https://github.com/Judepragash/vitalpointzIOT_Docs/raw/master/2%20DO-SSH2droplet.png)
+
 type 'yes' when prompted by SSH. 
 
 c) The SSH shell presents customized Shell of vitalpointz secure IOT Core/Core Lite.
 
+![](https://github.com/Judepragash/vitalpointzIOT_Docs/raw/master/2%20DO-install.png)
+
 type Install to install the IOT Core/Core Lite Software.
 
 d) Accept EULA by typing 'yes' when prompted.
+
+![](https://github.com/Judepragash/vitalpointzIOT_Docs/raw/master/2%20DO-EulaAccept.png)
+
+e) Follow the prompt and provide questions. short organization name will be used to construct web address for your instance IOT Core/Core Lite.
+![](https://github.com/Judepragash/vitalpointzIOT_Docs/raw/master/2%20DO-Install_root%20creation.png)
+
+f) Enter 'yes' to allow vitalpointz to monitor the performance of the IOT core/Core Lite instance and also to provide periodic software updates and certificate management services.
+
+![](https://github.com/Judepragash/vitalpointzIOT_Docs/raw/master/2%20DO-AppMonitoring.png)
+
+g) Review your entries one last time before setting up the service
+
+![](https://github.com/Judepragash/vitalpointzIOT_Docs/raw/master/2%20DO-Install%20final%20Confirm.png)
+
+type 'yes'. 
+Now, the IOT core/core lite software will be brought up.
 
 
 ## About vitalpointz,Inc
