@@ -28,11 +28,15 @@ b) Select vitalpointz IOT Core Lite card and click on ‘Create Droplet’
 
 c) Select the droplet resource sizing. A standard droplet with 2 Core CPU & 4GB RAM is the smallest Iot Core lite needs. 
 
+![](https://github.com/Judepragash/vitalpointzIOT_Docs/raw/master/DO-Droplet%20Size.png)
+
 d) Adding Block storage is optional. 
 
 e) Select the datacenter region of your preference.
 
 f) Select additional options as below
+
+![](https://github.com/Judepragash/vitalpointzIOT_Docs/raw/master/DO-Addl%20Options.png)
 
 g) Select a SSH Key if you have one already or create your own SSH key and upload it. You can find tutorial on how to create your own SSH Key and upload [here](https://www.digitalocean.com/docs/droplets/how-to/add-ssh-keys/) 
 
@@ -40,6 +44,8 @@ Note: Keep your SSH key safe and handy. It is required to setup the IoT Service 
 
 h) Create droplet
 Enter One Droplet and provide the host name of your choice. 
+
+![](https://github.com/Judepragash/vitalpointzIOT_Docs/raw/master/Do-Finalize.png)
 
 Click Create.
 
