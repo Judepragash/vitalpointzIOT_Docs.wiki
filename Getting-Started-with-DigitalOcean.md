@@ -3,7 +3,9 @@ Thank you for choosing vitalpointz Secure IOT Core/ IOT Core Lite edition.
 This document will walk you through the installation and bring up of the vitalpointz Secure IOT Core /Core Lite in a Digital Ocean droplet.  This guide is not intended to teach concepts or how to use vitalpointz IOT Core/Core Lite software. For that kind of information please refer to our youtube playlist of tutorials. 
 
 In case you face difficulties or require support in installing or restoring from back up vitalpointz IOT Core/Core Lite software, you can find help here:
+
 •	Refer to Vitalpointz IoT Core FAQ pages
+
 •	Contact our technical support via email support@vitalpointz.net
 
 ## Installing vitalpointz Secure IOT Core /Core Lite on DigitalOcean
