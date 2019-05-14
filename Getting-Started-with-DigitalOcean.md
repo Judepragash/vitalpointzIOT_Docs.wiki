@@ -16,7 +16,7 @@ Software release available under DigitalOcean’s marketplace and its minimum re
 
 Note: Every new instance comes loaded with 1024 device licenses. This means upto 1024 devices can be added and on-boarded on the IOT software without purchasing additional license. 
 
-### Step-1 Spin up a Droplet
+### Step 1 : Spin up a Droplet
 
 a) Login to your [DigitalOcean](https://cloud.digitalocean.com ) cloud account. 
 If you do not have an account with Digitalocean, sign up using this [link](https://m.do.co/c/af19e6df9ca6) to get free credit of $100 for 60 days  
@@ -49,7 +49,7 @@ Enter One Droplet and provide the host name of your choice.
 
 Click Create.
 
-Step 2 : Setup up the IOT Service
+## Step 2: Setup up the IOT Service
 
 
 ## About vitalpointz,Inc
