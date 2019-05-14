@@ -21,6 +21,9 @@ Note: Every new instance comes loaded with 1024 device licenses. This means upto
 a) Login to your [DigitalOcean](https://cloud.digitalocean.com ) cloud account. 
 If you do not have an account with Digitalocean, sign up using this [link](https://m.do.co/c/af19e6df9ca6) to get free credit of $100 for 60 days  
 
+![](https://github.com/Judepragash/vitalpointzIOT_Docs/raw/master/DO-marketplace.png)
+
+
 b) Select vitalpointz IOT Core Lite card and click on ‘Create Droplet’
 
 c) Select the droplet resource sizing. A standard droplet with 2 Core CPU & 4GB RAM is the smallest Iot Core lite needs. 
